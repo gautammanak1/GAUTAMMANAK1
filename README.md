@@ -31,7 +31,7 @@
 
 ```python
 class GautamManak:
-    role            = "Developer Advocate @ Fetch.ai · ASI1 Lead India"
+    role            = "Senior Developer Advocate @ Fetch.ai · ASI1 Lead India"
     specialization  = ["AI Agent Architecture", "MCP/A2A Protocols", "DevRel & Ecosystem Growth"]
     stack           = ["Python", "TypeScript", "Next.js", "Node.js", "LangChain", "CrewAI"]
     shipped         = ["uagent-a2a-adapter (PyPI)", "asi1-mcp-cli (PyPI)",
@@ -112,7 +112,7 @@ class GautamManak:
 <img src="https://www.fetch.ai/Images/logo/fetch_logo_white.svg" width="60" alt="Fetch.ai" />
 </td>
 <td>
-<strong>Developer Advocate</strong> &nbsp;•&nbsp; <a href="https://fetch.ai">Fetch.ai</a><br/>
+<strong>Senior Developer Advocate</strong> &nbsp;•&nbsp; <a href="https://fetch.ai">Fetch.ai</a><br/>
 <sub>Aug 2024 — Present &nbsp;|&nbsp; Remote</sub>
 <br/><br/>
 <strong>→</strong> Led <strong>100+ hackathons & workshops</strong> across India, directly onboarding thousands of developers to the uAgent ecosystem<br/>
@@ -126,7 +126,7 @@ class GautamManak:
 <img src="https://www.fetch.ai/Images/logo/fetch_logo_white.svg" width="60" alt="Fetch.ai" />
 </td>
 <td>
-<strong>Developer Advocate Intern</strong> &nbsp;•&nbsp; <a href="https://fetch.ai">Fetch.ai</a><br/>
+<strong>Senior Developer Advocate Intern</strong> &nbsp;•&nbsp; <a href="https://fetch.ai">Fetch.ai</a><br/>
 <sub>May 2024 — Jul 2024 &nbsp;|&nbsp; Remote</sub>
 <br/><br/>
 <strong>→</strong> Built <strong>PoC agent projects</strong> using LangChain, OpenAI APIs, and uAgents — several shipped to production<br/>
