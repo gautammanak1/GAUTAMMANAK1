@@ -494,10 +494,10 @@ No activity tracked
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Adept AI — Deep Dive](https://dev.to/gautammanak1/adept-ai-deep-dive-1e) Dec 04, 2026
 - [ASI:Work — Deep Dive](https://dev.to/gautammanak1/asiwork-deep-dive-274g) Dec 03, 2026
 - [SuperAGI — Deep Dive](https://dev.to/gautammanak1/superagi-deep-dive-10bf) Sep 30, 2026
-- [Fetch.ai — Deep Dive](https://dev.to/gautammanak1/fetchai-deep-dive-1lm) Sep 29, 2026
-- [Adept AI — Deep Dive](https://dev.to/gautammanak1/adept-ai-deep-dive-5d02) Sep 28, 2026<!-- BLOG-POST-LIST:END -->
+- [Fetch.ai — Deep Dive](https://dev.to/gautammanak1/fetchai-deep-dive-1lm) Sep 29, 2026<!-- BLOG-POST-LIST:END -->
 
 > Powered by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — auto-fetches from [Dev.to](https://dev.to/gautammanak1) & [Medium](https://medium.com/@gautammanak1)
 
