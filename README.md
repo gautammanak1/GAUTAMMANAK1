@@ -494,10 +494,10 @@ No activity tracked
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [CoreWeave — Deep Dive](https://dev.to/gautammanak1/coreweave-deep-dive-16mn) Dec 10, 2026
 - [From Campus Ambassador to Senior Developer Advocate at Fetch.ai:](https://medium.com/@gautammanak1/from-campus-ambassador-to-senior-developer-advocate-at-fetch-ai-adfaba43e90f?source=rss-80f092f26777------2) Dec 10, 2026
 - [Composio — Deep Dive](https://dev.to/gautammanak1/composio-deep-dive-51n0) Dec 09, 2026
-- [CoreWeave — Deep Dive](https://dev.to/gautammanak1/coreweave-deep-dive-3pcm) Dec 08, 2026
-- [Qualcomm — Deep Dive](https://dev.to/gautammanak1/qualcomm-deep-dive-3al5) Dec 07, 2026<!-- BLOG-POST-LIST:END -->
+- [CoreWeave — Deep Dive](https://dev.to/gautammanak1/coreweave-deep-dive-3pcm) Dec 08, 2026<!-- BLOG-POST-LIST:END -->
 
 > Powered by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — auto-fetches from [Dev.to](https://dev.to/gautammanak1) & [Medium](https://medium.com/@gautammanak1)
 
