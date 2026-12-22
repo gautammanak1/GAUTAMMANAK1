@@ -494,10 +494,10 @@ No activity tracked
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Semantic Kernel — Deep Dive](https://dev.to/gautammanak1/semantic-kernel-deep-dive-2h15) Dec 21, 2026
 - [Luma AI — Deep Dive](https://dev.to/gautammanak1/luma-ai-deep-dive-2h35) Dec 18, 2026
 - [Cohere — Deep Dive](https://dev.to/gautammanak1/cohere-deep-dive-ii1) Dec 17, 2026
-- [Introducing Athena Deep Work Mode: Turning AI Conversations into Real Work](https://medium.com/@gautammanak1/introducing-athena-deep-work-mode-turning-ai-conversations-into-real-work-04943370ebb9?source=rss-80f092f26777------2) Dec 17, 2026
-- [Anyscale — Deep Dive](https://dev.to/gautammanak1/anyscale-deep-dive-47ao) Dec 16, 2026<!-- BLOG-POST-LIST:END -->
+- [Introducing Athena Deep Work Mode: Turning AI Conversations into Real Work](https://medium.com/@gautammanak1/introducing-athena-deep-work-mode-turning-ai-conversations-into-real-work-04943370ebb9?source=rss-80f092f26777------2) Dec 17, 2026<!-- BLOG-POST-LIST:END -->
 
 > Powered by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — auto-fetches from [Dev.to](https://dev.to/gautammanak1) & [Medium](https://medium.com/@gautammanak1)
 
