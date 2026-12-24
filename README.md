@@ -494,10 +494,10 @@ No activity tracked
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SingularityNET — Deep Dive](https://dev.to/gautammanak1/singularitynet-deep-dive-43mi) Dec 23, 2026
+- [Turn an MCP into an Agent on Agentverse](https://medium.com/fetch-ai/turn-an-mcp-into-an-agent-on-agentverse-612397fed4be?source=rss-80f092f26777------2) Dec 23, 2026
 - [Cruise — Deep Dive](https://dev.to/gautammanak1/cruise-deep-dive-1fcn) Dec 22, 2026
-- [Semantic Kernel — Deep Dive](https://dev.to/gautammanak1/semantic-kernel-deep-dive-2h15) Dec 21, 2026
-- [Luma AI — Deep Dive](https://dev.to/gautammanak1/luma-ai-deep-dive-2h35) Dec 18, 2026
-- [Cohere — Deep Dive](https://dev.to/gautammanak1/cohere-deep-dive-ii1) Dec 17, 2026<!-- BLOG-POST-LIST:END -->
+- [Semantic Kernel — Deep Dive](https://dev.to/gautammanak1/semantic-kernel-deep-dive-2h15) Dec 21, 2026<!-- BLOG-POST-LIST:END -->
 
 > Powered by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — auto-fetches from [Dev.to](https://dev.to/gautammanak1) & [Medium](https://medium.com/@gautammanak1)
 
