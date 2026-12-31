@@ -494,10 +494,10 @@ No activity tracked
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Aleph Alpha — Deep Dive](https://dev.to/gautammanak1/aleph-alpha-deep-dive-1jop) Dec 30, 2026
 - [Writer — Deep Dive](https://dev.to/gautammanak1/writer-deep-dive-gkk) Dec 29, 2026
 - [OpenAI Safety — Deep Dive](https://dev.to/gautammanak1/openai-safety-deep-dive-1njh) Dec 28, 2026
-- [Pydantic AI — Deep Dive](https://dev.to/gautammanak1/pydantic-ai-deep-dive-3kgd) Dec 25, 2026
-- [Rivet — Deep Dive](https://dev.to/gautammanak1/rivet-deep-dive-3dn2) Dec 24, 2026<!-- BLOG-POST-LIST:END -->
+- [Pydantic AI — Deep Dive](https://dev.to/gautammanak1/pydantic-ai-deep-dive-3kgd) Dec 25, 2026<!-- BLOG-POST-LIST:END -->
 
 > Powered by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) — auto-fetches from [Dev.to](https://dev.to/gautammanak1) & [Medium](https://medium.com/@gautammanak1)
 
